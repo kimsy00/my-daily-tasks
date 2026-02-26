@@ -1,13 +1,22 @@
-import { useState } from "react";
-import { useTodos } from "@/hooks/useTodos";
+import { useState, useEffect } from "react";
+import { useTodoStore } from "@/store/useTodoStore";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Plus, Trash2 } from "lucide-react";
+import { Plus, Trash2, Loader2 } from "lucide-react";
 
 const Index = () => {
   const [input, setInput] = useState("");
-  const { todos, add, toggle, remove } = useTodos();
+  const todos = useTodoStore((s) => s.todos);
+  const loading = useTodoStore((s) => s.loading);
+  const add = useTodoStore((s) => s.add);
+  const toggle = useTodoStore((s) => s.toggle);
+  const remove = useTodoStore((s) => s.remove);
+  const fetchTodos = useTodoStore((s) => s.fetch);
+
+  useEffect(() => {
+    fetchTodos();
+  }, [fetchTodos]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -67,7 +76,13 @@ const Index = () => {
           </p>
         )}
 
-        {todos.length === 0 && (
+        {loading && todos.length === 0 && (
+          <div className="mt-12 flex justify-center text-muted-foreground">
+            <Loader2 className="h-5 w-5 animate-spin" />
+          </div>
+        )}
+
+        {!loading && todos.length === 0 && (
           <p className="mt-12 text-center text-sm text-muted-foreground">
             아직 할 일이 없습니다
           </p>
