@@ -1,0 +1,425 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "Sb38u",
+      "x": 0,
+      "y": 0,
+      "name": "Todo App - Desktop",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "#F5F5F5",
+      "layout": "vertical",
+      "padding": [
+        108,
+        0,
+        0,
+        0
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "gVgPM",
+          "name": "Content",
+          "width": 448,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "text",
+              "id": "cm7uF",
+              "name": "Title",
+              "fill": "#020817",
+              "content": "할 일",
+              "lineHeight": 1,
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "700",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "frame",
+              "id": "GwtME",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": 32,
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "pgVDd",
+              "name": "Form",
+              "width": "fill_container",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CAtli",
+                  "name": "Input",
+                  "width": "fill_container",
+                  "height": 40,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 6,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#E2E8F0"
+                  },
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qDzOl",
+                      "name": "inputText",
+                      "fill": "#94A3B8",
+                      "content": "새로운 할 일을 입력하세요",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2DRbR",
+                  "name": "Add Button",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "#0F172A",
+                  "cornerRadius": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "GzUOU",
+                      "name": "addIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#F8FAFC"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "EO4su",
+              "name": "Spacer 2",
+              "width": "fill_container",
+              "height": 24,
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "jBm8k",
+              "name": "Todo List",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IDuE1",
+                  "name": "Todo Item",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "B4FU9",
+                      "name": "Checkbox",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 3,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#0F172A"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "nhzqs",
+                      "name": "txt1",
+                      "fill": "#020817",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "프로젝트 기획서 작성하기",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "NKuMq",
+                      "name": "del1",
+                      "opacity": 0.5,
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "trash-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#64748B"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4NIw9",
+                  "name": "Todo Item Done",
+                  "width": "fill_container",
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RQgNP",
+                      "name": "Checkbox Checked",
+                      "width": 16,
+                      "height": 16,
+                      "fill": "#0F172A",
+                      "cornerRadius": 3,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "jv7Wo",
+                          "name": "chk2",
+                          "width": 10,
+                          "height": 10,
+                          "iconFontName": "check",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "HLMGV",
+                      "name": "txt2",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "팀 미팅 준비하기",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "OFReZ",
+                      "name": "del2",
+                      "opacity": 0.5,
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "trash-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#64748B"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kkGmw",
+                  "name": "Todo Item 3",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XfTga",
+                      "name": "Checkbox",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 3,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#0F172A"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "yuMVr",
+                      "name": "txt3",
+                      "fill": "#020817",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Supabase 데이터베이스 설계",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "Q1ldx",
+                      "name": "del3",
+                      "opacity": 0.5,
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "trash-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#64748B"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C8Voc",
+                  "name": "Todo Item 4",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "f9muh",
+                      "name": "Checkbox",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 3,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#0F172A"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "WI14B",
+                      "name": "txt4",
+                      "fill": "#020817",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "UI 디자인 리뷰",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "lpZHr",
+                      "name": "del4",
+                      "opacity": 0.5,
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "trash-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#64748B"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l39LS",
+                  "name": "Todo Item Done 2",
+                  "width": "fill_container",
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jomAo",
+                      "name": "Checkbox Checked",
+                      "width": 16,
+                      "height": 16,
+                      "fill": "#0F172A",
+                      "cornerRadius": 3,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "2DAzs",
+                          "name": "chk5",
+                          "width": 10,
+                          "height": 10,
+                          "iconFontName": "check",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "fG0W9",
+                      "name": "txt5",
+                      "fill": "#64748B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "zustand 상태관리 설정",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "8JuB5",
+                      "name": "del5",
+                      "opacity": 0.5,
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "trash-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#64748B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0bmdo",
+              "name": "Spacer 3",
+              "width": "fill_container",
+              "height": 16,
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "5ye8h",
+              "name": "Remaining",
+              "fill": "#64748B",
+              "content": "3개 남음",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

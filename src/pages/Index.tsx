@@ -29,7 +29,9 @@ const Index = () => {
   return (
     <div className="flex min-h-screen items-start justify-center bg-background px-4 pt-[12vh]">
       <div className="w-full max-w-md">
-        <h1 className="mb-8 text-3xl font-bold tracking-tight text-foreground">할 일</h1>
+        <h1 className="mb-8 text-3xl font-bold tracking-tight text-foreground">
+          할 일
+        </h1>
 
         <form onSubmit={handleSubmit} className="mb-6 flex gap-2">
           <Input
@@ -55,7 +57,9 @@ const Index = () => {
               />
               <span
                 className={`flex-1 text-sm transition-all ${
-                  todo.done ? "text-muted-foreground line-through" : "text-foreground"
+                  todo.done
+                    ? "text-muted-foreground line-through"
+                    : "text-foreground"
                 }`}
               >
                 {todo.text}
